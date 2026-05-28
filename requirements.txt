@@ -1,0 +1,38 @@
+# Core agent framework
+langgraph>=0.3
+langchain>=0.3
+langchain-core>=0.3
+langchain-anthropic>=0.3
+langchain-openai>=0.2
+anthropic>=0.40
+
+# HTTP & HTML parsing
+httpx>=0.27
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# PDF text extraction
+pdfplumber>=0.11
+
+# Academic APIs
+arxiv>=2.1                  # arXiv API client
+xmltodict>=0.14             # parse Elsevier XML full-text responses
+
+# Integrations
+slack-sdk>=3.30
+aiosqlite>=0.20
+aiofiles>=23.0
+
+# Config & validation
+pydantic>=2.7
+pydantic-settings>=2.4
+python-dotenv>=1.0
+
+# CLI & output
+rich>=13.0
+typer>=0.12
+
+# Dev
+pytest>=8.0
+pytest-asyncio>=0.24
+ruff>=0.5
