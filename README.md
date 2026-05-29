@@ -51,7 +51,7 @@ LLM is still used only in:
 ## Quickstart
 
 ```bash
-cd /Users/superzmh/Downloads/langgraph-agent
+cd your file directory
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -61,7 +61,7 @@ cp .env.example .env
 Run:
 
 ```bash
-python main.py "short-term EV charging utilization prediction using graphical models"
+python main.py "your research topic like ML, DL, demand prediction etc."
 ```
 
 Outputs:
@@ -150,5 +150,4 @@ This repository is designed for configuration-based switching:
 - no code changes needed to switch `direct_api`/`cursor_sdk`
 - just update `.env` values
 
-When sharing publicly, keep `.env` out of git and provide `.env.example` only.
 
